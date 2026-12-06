@@ -1,0 +1,25 @@
+{{define "content"}}
+<h2>ورود به حساب</h2>
+
+{{if .Error}}
+<div class="alert error">{{.Error}}</div>
+{{end}}
+
+<form method="POST" action="/login">
+    <div class="form-group">
+        <label for="username">نام کاربری</label>
+        <input type="text" id="username" name="username" required>
+    </div>
+
+    <div class="form-group">
+        <label for="password">رمز عبور</label>
+        <input type="password" id="password" name="password" required>
+    </div>
+
+    <button type="submit">ورود</button>
+</form>
+
+<p class="hint">
+    حساب کاربری ندارید؟ <a href="/register">ثبت‌نام کنید</a>
+</p>
+{{end}}

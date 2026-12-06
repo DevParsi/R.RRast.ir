@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{.Title}} - RooRast</title>
+    <link rel="stylesheet" href="/static/css/DevParsi.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="/">RooRast</a>
+        {{if .IsLoggedIn}}
+        <a href="/dashboard">داشبورد</a>
+        <a href="/logout">خروج</a>
+        {{else}}
+        <a href="/login">ورود</a>
+        <a href="/register">ثبت نام</a>
+        {{end}}
+    </nav>
+</header>
+
+<main>
+    {{template "content" .}}
+</main>
+
+<footer>
+    <p>𝐉𝐮𝐬𝐭 <a href="https://t.me/Dev_Parsi">𝐃𝐞𝐯𝐏𝐚𝐫𝐬𝐢</a> & 𝐂𝐨𝐟𝐟𝐞𝐞</p>
+</footer>
+</body>
+</html>
