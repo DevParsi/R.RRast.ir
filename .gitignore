@@ -1,0 +1,60 @@
+# ==================== RooRast .gitignore ====================
+
+# --- Runtime Data (دیتابیس و فایل‌های کاربر) ---
+data/
+*.an
+*.deep
+*.ast
+
+# --- Build Outputs (باینری‌های کامپایل‌شده) ---
+roorast-server
+roorast-cli
+*.exe
+*.exe~
+*.dll
+*.so
+*.dylib
+
+# --- Go ---
+# باینری‌های Go
+*.test
+*.out
+
+# --- IDE & Editor ---
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# --- OS Files ---
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Temporary Files ---
+*.tmp
+*.temp
+.cache/
+
+# --- Environment (اختیاری - اگر env محلی داری) ---
+.env
+.env.local
+
+# --- Test Coverage ---
+coverage.out
+
+# --- Vendor (اگر از vendor استفاده کنی) ---
+# vendor/
