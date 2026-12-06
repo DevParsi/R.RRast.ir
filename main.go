@@ -1,6 +1,8 @@
 package main
 
 import (
+	"log"
+
 	"github.com/DevParsi/R.RRast.ir/internal/config"
 	"github.com/gin-gonic/gin"
 )
@@ -16,12 +18,7 @@ func main() {
 		})
 	})
 
-	port := cfg.Port
-	if port == "" {
-		port = "8080"
-	}
-	err := rr.Run(":" + port)
-	if err != nil {
-		return
+	if err := rr.Run(":" + cfg.Port); err != nil {
+		log.Fatal("Failed to start server:", err)
 	}
 }
