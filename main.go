@@ -12,4 +12,9 @@ func main() {
 			"status": "pong",
 		})
 	})
+
+	err := rr.Run(":8080")
+	if err != nil {
+		return
+	}
 }
